@@ -1,5 +1,7 @@
 ## Song's Algorithm Problem Solving
 
+** 2021.09.17 이후의 내역은 Issues 통해 확인
+
 
 ### 📁 [HackerRank](https://github.com/eeeesong/Algorithm/wiki/📁-HackerRank)
 - [https://www.hackerrank.com](https://www.hackerrank.com/)의 문제 풀이 정리
