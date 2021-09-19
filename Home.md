@@ -1,7 +1,10 @@
-## Song's Algorithm Problem Solving
+## 문서 정리
 
-** 2021.09.17 이후의 내역은 Issues 통해 확인
+[시간 복잡도](https://github.com/eeeesong/Algorithm/wiki/Time-Complexity)
 
+## 2021.09.17 이전의 문제 풀이 정리
+
+> 이후엔 Issue를 통해 정리
 
 ### 📁 [HackerRank](https://github.com/eeeesong/Algorithm/wiki/📁-HackerRank)
 - [https://www.hackerrank.com](https://www.hackerrank.com/)의 문제 풀이 정리
