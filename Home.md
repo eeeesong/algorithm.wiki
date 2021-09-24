@@ -2,6 +2,8 @@
 
 [시간 복잡도](https://github.com/eeeesong/Algorithm/wiki/Time-Complexity)
 
+[정렬 알고리즘](https://github.com/eeeesong/algorithm/wiki/정렬-알고리즘)
+
 ## 2021.09.17 이전의 문제 풀이 정리
 
 > 이후엔 Issue를 통해 정리
